@@ -13,14 +13,15 @@ export default function Home() {
   return (
     <>
       <main className="grid grid-cols-4 gap-2 w-full h-screen py-2 px-2 home-page">
-        <Intro />
+        {/* <Intro />
         <AboutMe />
         <Skills />
         <Background />
         <Projects />
         <Status />
         <Process />
-        <Copyright />
+        <Copyright /> */}
+        <p> Portfolio is currently going through some reworks and redesigning! Will be back soon! :) </p>
       </main>
       <Analytics />
     </>
